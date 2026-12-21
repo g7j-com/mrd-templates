@@ -1,0 +1,618 @@
+[
+  {
+    "slug": "mrd-generator",
+    "name": "MRD Generator",
+    "category": "requirements-management",
+    "dedicated_page": true,
+    "tagline": "Flagship · 10 Sections · PPTX / Word / PDF",
+    "url": "https://mrd.cc/tools/mrd-generator/"
+  },
+  {
+    "slug": "prd-generator",
+    "name": "PRD Generator",
+    "category": "requirements-management",
+    "dedicated_page": true,
+    "tagline": "9 Sections · Cursor & Claude Code Specs",
+    "url": "https://mrd.cc/tools/prd-generator/"
+  },
+  {
+    "slug": "persona-generator",
+    "name": "User Persona Generator",
+    "category": "customer-discovery",
+    "dedicated_page": true,
+    "tagline": "JTBD & Buying Committee Criteria",
+    "url": "https://mrd.cc/tools/persona-generator/"
+  },
+  {
+    "slug": "competitor-analysis",
+    "name": "Competitor Analysis Tool",
+    "category": "market-research",
+    "dedicated_page": true,
+    "tagline": "Pricing, Feature Matrix & SWOT",
+    "url": "https://mrd.cc/tools/competitor-analysis/"
+  },
+  {
+    "slug": "tam-sam-som-calculator",
+    "name": "TAM / SAM / SOM Calculator",
+    "category": "market-research",
+    "dedicated_page": true,
+    "tagline": "Top-Down & Bottom-Up · USD/EUR/GBP",
+    "url": "https://mrd.cc/tools/tam-sam-som-calculator/"
+  },
+  {
+    "slug": "user-story-generator",
+    "name": "User Story Generator",
+    "category": "agile-development",
+    "dedicated_page": true,
+    "tagline": "As a / I want / So that + Gherkin AC",
+    "url": "https://mrd.cc/tools/user-story-generator/"
+  },
+  {
+    "slug": "requirements-analyzer",
+    "name": "RICE Prioritization Calculator",
+    "category": "product-planning",
+    "dedicated_page": true,
+    "tagline": "Reach × Impact × Conf ÷ Effort",
+    "url": "https://mrd.cc/tools/requirements-analyzer/"
+  },
+  {
+    "slug": "product-roadmap-generator",
+    "name": "Product Roadmap Generator",
+    "category": "product-planning",
+    "dedicated_page": true,
+    "tagline": "Now / Next / Later & Quarterly Q1–Q4",
+    "url": "https://mrd.cc/tools/product-roadmap-generator/"
+  },
+  {
+    "slug": "swot-analysis-generator",
+    "name": "SWOT Analysis Generator",
+    "category": "market-research",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · 2×2 Interactive Quadrant",
+    "url": "https://mrd.cc/tools/swot-analysis-generator/"
+  },
+  {
+    "slug": "pestle-analysis-tool",
+    "name": "PESTLE Analysis Tool",
+    "category": "market-research",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · 6-Factor Macro Grid",
+    "url": "https://mrd.cc/tools/pestle-analysis-tool/"
+  },
+  {
+    "slug": "market-research-generator",
+    "name": "Market Research Generator",
+    "category": "market-research",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · 6-Part Research Brief",
+    "url": "https://mrd.cc/tools/market-research-generator/"
+  },
+  {
+    "slug": "market-analysis-tool",
+    "name": "Market Analysis Tool",
+    "category": "market-research",
+    "dedicated_page": false,
+    "tagline": "Industry Drivers & Maturity Score",
+    "url": "https://mrd.cc/tools/market-analysis-tool/"
+  },
+  {
+    "slug": "porters-five-forces",
+    "name": "Porter's Five Forces",
+    "category": "market-research",
+    "dedicated_page": false,
+    "tagline": "5-Force Structural Profitability",
+    "url": "https://mrd.cc/tools/porters-five-forces/"
+  },
+  {
+    "slug": "market-opportunity-calculator",
+    "name": "Market Opportunity Calculator",
+    "category": "market-research",
+    "dedicated_page": false,
+    "tagline": "Weighted Opportunity Score (0–100)",
+    "url": "https://mrd.cc/tools/market-opportunity-calculator/"
+  },
+  {
+    "slug": "customer-feedback-analyzer",
+    "name": "Customer Feedback Analyzer",
+    "category": "customer-discovery",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Sentiment & Theme Extraction",
+    "url": "https://mrd.cc/tools/customer-feedback-analyzer/"
+  },
+  {
+    "slug": "jtbd-generator",
+    "name": "Jobs To Be Done Generator",
+    "category": "customer-discovery",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Functional, Emotional & Social Jobs",
+    "url": "https://mrd.cc/tools/jtbd-generator/"
+  },
+  {
+    "slug": "customer-journey-map-generator",
+    "name": "Customer Journey Map Generator",
+    "category": "customer-discovery",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · 5-Stage Visual Journey Board",
+    "url": "https://mrd.cc/tools/customer-journey-map-generator/"
+  },
+  {
+    "slug": "customer-interview-generator",
+    "name": "Customer Interview Generator",
+    "category": "customer-discovery",
+    "dedicated_page": false,
+    "tagline": "Non-Leading Mom-Test Script",
+    "url": "https://mrd.cc/tools/customer-interview-generator/"
+  },
+  {
+    "slug": "empathy-map-generator",
+    "name": "Empathy Map Generator",
+    "category": "customer-discovery",
+    "dedicated_page": false,
+    "tagline": "Says / Thinks / Does / Feels 4-Grid",
+    "url": "https://mrd.cc/tools/empathy-map-generator/"
+  },
+  {
+    "slug": "user-research-plan-generator",
+    "name": "User Research Plan Generator",
+    "category": "customer-discovery",
+    "dedicated_page": false,
+    "tagline": "Hypotheses, Sample & Timeline",
+    "url": "https://mrd.cc/tools/user-research-plan-generator/"
+  },
+  {
+    "slug": "business-model-canvas",
+    "name": "Business Model Canvas",
+    "category": "product-strategy",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · 9-Block Strategy Canvas",
+    "url": "https://mrd.cc/tools/business-model-canvas/"
+  },
+  {
+    "slug": "lean-canvas-generator",
+    "name": "Lean Canvas Generator",
+    "category": "product-strategy",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · 9-Block Startup Canvas",
+    "url": "https://mrd.cc/tools/lean-canvas-generator/"
+  },
+  {
+    "slug": "value-proposition-canvas",
+    "name": "Value Proposition Canvas",
+    "category": "product-strategy",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Value Map ↔ Customer Profile",
+    "url": "https://mrd.cc/tools/value-proposition-canvas/"
+  },
+  {
+    "slug": "product-vision-generator",
+    "name": "Product Vision Generator",
+    "category": "product-strategy",
+    "dedicated_page": false,
+    "tagline": "Geoffrey Moore & 3-Year North Star",
+    "url": "https://mrd.cc/tools/product-vision-generator/"
+  },
+  {
+    "slug": "product-positioning-generator",
+    "name": "Product Positioning Generator",
+    "category": "product-strategy",
+    "dedicated_page": false,
+    "tagline": "April Dunford 5-Step Positioning",
+    "url": "https://mrd.cc/tools/product-positioning-generator/"
+  },
+  {
+    "slug": "product-strategy-generator",
+    "name": "Product Strategy Generator",
+    "category": "product-strategy",
+    "dedicated_page": false,
+    "tagline": "Diagnosis, Guiding Policy & Bets",
+    "url": "https://mrd.cc/tools/product-strategy-generator/"
+  },
+  {
+    "slug": "brd-generator",
+    "name": "BRD Generator",
+    "category": "requirements-management",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Business Objectives, Scope & ROI",
+    "url": "https://mrd.cc/tools/brd-generator/"
+  },
+  {
+    "slug": "acceptance-criteria-generator",
+    "name": "Acceptance Criteria Generator",
+    "category": "requirements-management",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Gherkin Given / When / Then",
+    "url": "https://mrd.cc/tools/acceptance-criteria-generator/"
+  },
+  {
+    "slug": "use-case-generator",
+    "name": "Use Case Generator",
+    "category": "requirements-management",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Actors, Main Flow & Exceptions",
+    "url": "https://mrd.cc/tools/use-case-generator/"
+  },
+  {
+    "slug": "functional-requirements-generator",
+    "name": "Functional Requirements Generator",
+    "category": "requirements-management",
+    "dedicated_page": false,
+    "tagline": "FR-01..FR-N System Spec Table",
+    "url": "https://mrd.cc/tools/functional-requirements-generator/"
+  },
+  {
+    "slug": "non-functional-requirements-generator",
+    "name": "Non-Functional Requirements Generator",
+    "category": "requirements-management",
+    "dedicated_page": false,
+    "tagline": "Latency, SLA, Security & Compliance",
+    "url": "https://mrd.cc/tools/non-functional-requirements-generator/"
+  },
+  {
+    "slug": "requirements-traceability-matrix",
+    "name": "Requirements Traceability Matrix",
+    "category": "requirements-management",
+    "dedicated_page": false,
+    "tagline": "MRD → PRD → Story → QA Mapping",
+    "url": "https://mrd.cc/tools/requirements-traceability-matrix/"
+  },
+  {
+    "slug": "moscow-prioritization",
+    "name": "MoSCoW Prioritization",
+    "category": "product-planning",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Must / Should / Could / Won’t",
+    "url": "https://mrd.cc/tools/moscow-prioritization/"
+  },
+  {
+    "slug": "impact-effort-matrix",
+    "name": "Impact Effort Matrix",
+    "category": "product-planning",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Quick Wins / Big Bets / Fill-Ins",
+    "url": "https://mrd.cc/tools/impact-effort-matrix/"
+  },
+  {
+    "slug": "kano-model-calculator",
+    "name": "Kano Model Calculator",
+    "category": "product-planning",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Basic / Performance / Delighters",
+    "url": "https://mrd.cc/tools/kano-model-calculator/"
+  },
+  {
+    "slug": "wsjf-calculator",
+    "name": "WSJF Calculator",
+    "category": "product-planning",
+    "dedicated_page": false,
+    "tagline": "Cost of Delay ÷ Job Duration",
+    "url": "https://mrd.cc/tools/wsjf-calculator/"
+  },
+  {
+    "slug": "feature-prioritization-tool",
+    "name": "Feature Prioritization Tool",
+    "category": "product-planning",
+    "dedicated_page": false,
+    "tagline": "Weighted Strategic Scorecard",
+    "url": "https://mrd.cc/tools/feature-prioritization-tool/"
+  },
+  {
+    "slug": "release-planning-generator",
+    "name": "Release Planning Generator",
+    "category": "product-planning",
+    "dedicated_page": false,
+    "tagline": "Alpha / Beta / GA Release Plan",
+    "url": "https://mrd.cc/tools/release-planning-generator/"
+  },
+  {
+    "slug": "user-flow-generator",
+    "name": "User Flow Generator",
+    "category": "ux-design",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Visual Node & Decision Flow",
+    "url": "https://mrd.cc/tools/user-flow-generator/"
+  },
+  {
+    "slug": "wireframe-generator",
+    "name": "Wireframe Generator",
+    "category": "ux-design",
+    "dedicated_page": false,
+    "tagline": "Low-Fi Layout Blueprint Blocks",
+    "url": "https://mrd.cc/tools/wireframe-generator/"
+  },
+  {
+    "slug": "information-architecture-generator",
+    "name": "Information Architecture Generator",
+    "category": "ux-design",
+    "dedicated_page": false,
+    "tagline": "Hierarchical Navigation & Taxonomy",
+    "url": "https://mrd.cc/tools/information-architecture-generator/"
+  },
+  {
+    "slug": "sitemap-generator",
+    "name": "Sitemap Generator",
+    "category": "ux-design",
+    "dedicated_page": false,
+    "tagline": "Visual Page Tree & URL Hierarchy",
+    "url": "https://mrd.cc/tools/sitemap-generator/"
+  },
+  {
+    "slug": "ux-audit-checklist",
+    "name": "UX Audit Checklist",
+    "category": "ux-design",
+    "dedicated_page": false,
+    "tagline": "Nielsen 10 Heuristics & WCAG Audit",
+    "url": "https://mrd.cc/tools/ux-audit-checklist/"
+  },
+  {
+    "slug": "usability-test-plan-generator",
+    "name": "Usability Test Plan Generator",
+    "category": "ux-design",
+    "dedicated_page": false,
+    "tagline": "Tasks, Success Metrics & Debrief",
+    "url": "https://mrd.cc/tools/usability-test-plan-generator/"
+  },
+  {
+    "slug": "sprint-planning-calculator",
+    "name": "Sprint Planning Calculator",
+    "category": "agile-development",
+    "dedicated_page": false,
+    "tagline": "Team Velocity & PTO Capacity Math",
+    "url": "https://mrd.cc/tools/sprint-planning-calculator/"
+  },
+  {
+    "slug": "story-point-calculator",
+    "name": "Story Point Calculator",
+    "category": "agile-development",
+    "dedicated_page": false,
+    "tagline": "Complexity × Uncertainty × Effort → Fibonacci",
+    "url": "https://mrd.cc/tools/story-point-calculator/"
+  },
+  {
+    "slug": "task-breakdown-generator",
+    "name": "Task Breakdown Generator",
+    "category": "agile-development",
+    "dedicated_page": false,
+    "tagline": "PRD / Story → FE, BE, QA & DevOps Tasks",
+    "url": "https://mrd.cc/tools/task-breakdown-generator/"
+  },
+  {
+    "slug": "epic-generator",
+    "name": "Epic Generator",
+    "category": "agile-development",
+    "dedicated_page": false,
+    "tagline": "Outcome, Child Stories & Scope Guardrails",
+    "url": "https://mrd.cc/tools/epic-generator/"
+  },
+  {
+    "slug": "definition-of-done-generator",
+    "name": "Definition of Done Generator",
+    "category": "agile-development",
+    "dedicated_page": false,
+    "tagline": "Code, QA, Telemetry & Docs Gates",
+    "url": "https://mrd.cc/tools/definition-of-done-generator/"
+  },
+  {
+    "slug": "sprint-retrospective-generator",
+    "name": "Sprint Retrospective Generator",
+    "category": "agile-development",
+    "dedicated_page": false,
+    "tagline": "Start / Stop / Continue / Action Owners",
+    "url": "https://mrd.cc/tools/sprint-retrospective-generator/"
+  },
+  {
+    "slug": "test-case-generator",
+    "name": "Test Case Generator",
+    "category": "testing-quality",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Positive, Negative & Edge Matrix",
+    "url": "https://mrd.cc/tools/test-case-generator/"
+  },
+  {
+    "slug": "test-plan-generator",
+    "name": "Test Plan Generator",
+    "category": "testing-quality",
+    "dedicated_page": false,
+    "tagline": "Scope, Environments, Entry/Exit Gates",
+    "url": "https://mrd.cc/tools/test-plan-generator/"
+  },
+  {
+    "slug": "bug-report-generator",
+    "name": "Bug Report Generator",
+    "category": "testing-quality",
+    "dedicated_page": false,
+    "tagline": "Repro Steps, Expected vs Actual, Severity",
+    "url": "https://mrd.cc/tools/bug-report-generator/"
+  },
+  {
+    "slug": "uat-checklist-generator",
+    "name": "UAT Checklist Generator",
+    "category": "testing-quality",
+    "dedicated_page": false,
+    "tagline": "Stakeholder Business Sign-Off Scenarios",
+    "url": "https://mrd.cc/tools/uat-checklist-generator/"
+  },
+  {
+    "slug": "qa-readiness-checker",
+    "name": "QA Readiness Checker",
+    "category": "testing-quality",
+    "dedicated_page": false,
+    "tagline": "Go / No-Go Quality Gate Score",
+    "url": "https://mrd.cc/tools/qa-readiness-checker/"
+  },
+  {
+    "slug": "product-kpi-generator",
+    "name": "Product KPI Generator",
+    "category": "product-analytics",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Leading, Lagging & Guardrail KPIs",
+    "url": "https://mrd.cc/tools/product-kpi-generator/"
+  },
+  {
+    "slug": "north-star-metric-calculator",
+    "name": "North Star Metric Calculator",
+    "category": "product-analytics",
+    "dedicated_page": false,
+    "tagline": "Breadth × Depth × Frequency × Efficiency",
+    "url": "https://mrd.cc/tools/north-star-metric-calculator/"
+  },
+  {
+    "slug": "aarrr-funnel-calculator",
+    "name": "AARRR Funnel Calculator",
+    "category": "product-analytics",
+    "dedicated_page": false,
+    "tagline": "Acquisition → Activation → Retention → Revenue",
+    "url": "https://mrd.cc/tools/aarrr-funnel-calculator/"
+  },
+  {
+    "slug": "retention-rate-calculator",
+    "name": "Retention Rate Calculator",
+    "category": "product-analytics",
+    "dedicated_page": false,
+    "tagline": "Logo Retention, GRR & Net Dollar Retention",
+    "url": "https://mrd.cc/tools/retention-rate-calculator/"
+  },
+  {
+    "slug": "churn-rate-calculator",
+    "name": "Churn Rate Calculator",
+    "category": "product-analytics",
+    "dedicated_page": false,
+    "tagline": "Monthly Churn → Annualized ARR Drag",
+    "url": "https://mrd.cc/tools/churn-rate-calculator/"
+  },
+  {
+    "slug": "product-metrics-dashboard",
+    "name": "Product Metrics Dashboard",
+    "category": "product-analytics",
+    "dedicated_page": false,
+    "tagline": "Executive PM Scorecard Snapshot",
+    "url": "https://mrd.cc/tools/product-metrics-dashboard/"
+  },
+  {
+    "slug": "saas-pricing-calculator",
+    "name": "SaaS Pricing Calculator",
+    "category": "business-pricing",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · Free/Pro/Team Tier ARR & Margin",
+    "url": "https://mrd.cc/tools/saas-pricing-calculator/"
+  },
+  {
+    "slug": "roi-calculator",
+    "name": "ROI Calculator",
+    "category": "business-pricing",
+    "dedicated_page": false,
+    "tagline": "Net Benefit, ROI % & Payback Period",
+    "url": "https://mrd.cc/tools/roi-calculator/"
+  },
+  {
+    "slug": "ltv-calculator",
+    "name": "LTV Calculator",
+    "category": "business-pricing",
+    "dedicated_page": false,
+    "tagline": "ARPA × Gross Margin ÷ Monthly Churn",
+    "url": "https://mrd.cc/tools/ltv-calculator/"
+  },
+  {
+    "slug": "cac-calculator",
+    "name": "CAC Calculator",
+    "category": "business-pricing",
+    "dedicated_page": false,
+    "tagline": "Blended CAC & Payback Months",
+    "url": "https://mrd.cc/tools/cac-calculator/"
+  },
+  {
+    "slug": "break-even-calculator",
+    "name": "Break-Even Calculator",
+    "category": "business-pricing",
+    "dedicated_page": false,
+    "tagline": "Fixed Costs ÷ Contribution Margin",
+    "url": "https://mrd.cc/tools/break-even-calculator/"
+  },
+  {
+    "slug": "revenue-forecast-generator",
+    "name": "Revenue Forecast Generator",
+    "category": "business-pricing",
+    "dedicated_page": false,
+    "tagline": "Compounding MRR, Churn & Expansion Forecast",
+    "url": "https://mrd.cc/tools/revenue-forecast-generator/"
+  },
+  {
+    "slug": "gtm-strategy-generator",
+    "name": "Go-to-Market Strategy Generator",
+    "category": "product-launch",
+    "dedicated_page": false,
+    "tagline": "Batch 1 · ICP, Channels, Messaging & Launch KPIs",
+    "url": "https://mrd.cc/tools/gtm-strategy-generator/"
+  },
+  {
+    "slug": "product-launch-plan-generator",
+    "name": "Product Launch Plan Generator",
+    "category": "product-launch",
+    "dedicated_page": false,
+    "tagline": "T-30 to T+30 Cross-Functional Schedule",
+    "url": "https://mrd.cc/tools/product-launch-plan-generator/"
+  },
+  {
+    "slug": "product-launch-checklist",
+    "name": "Product Launch Checklist",
+    "category": "product-launch",
+    "dedicated_page": true,
+    "tagline": "15 Go/No-Go Launch Gates",
+    "url": "https://mrd.cc/tools/product-launch-checklist/"
+  },
+  {
+    "slug": "release-notes-generator",
+    "name": "Product Release Notes Generator",
+    "category": "product-launch",
+    "dedicated_page": false,
+    "tagline": "Customer-Facing Changelog & Migration Notes",
+    "url": "https://mrd.cc/tools/release-notes-generator/"
+  },
+  {
+    "slug": "product-announcement-generator",
+    "name": "Product Announcement Generator",
+    "category": "product-launch",
+    "dedicated_page": false,
+    "tagline": "Email, In-App Banner & Social Copy",
+    "url": "https://mrd.cc/tools/product-announcement-generator/"
+  },
+  {
+    "slug": "product-document-converter",
+    "name": "Product Document Converter",
+    "category": "ai-product-tools",
+    "dedicated_page": false,
+    "tagline": "MRD ↔ PRD ↔ BRD ↔ Exec Brief",
+    "url": "https://mrd.cc/tools/product-document-converter/"
+  },
+  {
+    "slug": "product-requirements-reviewer",
+    "name": "Product Requirements Reviewer",
+    "category": "ai-product-tools",
+    "dedicated_page": false,
+    "tagline": "Ambiguity, Missing AC & Scope Bloat Audit",
+    "url": "https://mrd.cc/tools/product-requirements-reviewer/"
+  },
+  {
+    "slug": "product-gap-analyzer",
+    "name": "Product Gap Analyzer",
+    "category": "ai-product-tools",
+    "dedicated_page": false,
+    "tagline": "Current vs Target Maturity Gap Matrix",
+    "url": "https://mrd.cc/tools/product-gap-analyzer/"
+  },
+  {
+    "slug": "ai-product-idea-generator",
+    "name": "AI Product Idea Generator",
+    "category": "ai-product-tools",
+    "dedicated_page": false,
+    "tagline": "Workflow Wedge, Data Moat & Risk Brief",
+    "url": "https://mrd.cc/tools/ai-product-idea-generator/"
+  },
+  {
+    "slug": "ai-feature-generator",
+    "name": "AI Feature Generator",
+    "category": "ai-product-tools",
+    "dedicated_page": false,
+    "tagline": "High-Leverage Feature Candidates + KPIs",
+    "url": "https://mrd.cc/tools/ai-feature-generator/"
+  }
+]

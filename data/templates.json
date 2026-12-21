@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "mrd-template",
+    "title": "Standard Market Requirements Document (MRD) Template",
+    "category": "General",
+    "doc_type": "saas",
+    "sections_count": 8,
+    "target_keyword": "MRD template",
+    "url": "https://mrd.cc/templates/mrd-template/",
+    "markdown_file": "templates/mrd-template.md"
+  },
+  {
+    "slug": "saas-mrd-template",
+    "title": "B2B SaaS MRD Template",
+    "category": "SaaS",
+    "doc_type": "saas",
+    "sections_count": 8,
+    "target_keyword": "SaaS MRD template",
+    "url": "https://mrd.cc/templates/saas-mrd-template/",
+    "markdown_file": "templates/saas-mrd-template.md"
+  },
+  {
+    "slug": "startup-mrd-template",
+    "title": "Lean Startup MRD Template",
+    "category": "Startup",
+    "doc_type": "saas",
+    "sections_count": 8,
+    "target_keyword": "startup MRD template",
+    "url": "https://mrd.cc/templates/startup-mrd-template/",
+    "markdown_file": "templates/startup-mrd-template.md"
+  },
+  {
+    "slug": "ai-product-mrd-template",
+    "title": "AI & LLM Product MRD Template",
+    "category": "AI Product",
+    "doc_type": "ai-product",
+    "sections_count": 8,
+    "target_keyword": "AI product MRD template",
+    "url": "https://mrd.cc/templates/ai-product-mrd-template/",
+    "markdown_file": "templates/ai-product-mrd-template.md"
+  },
+  {
+    "slug": "mobile-app-mrd-template",
+    "title": "Mobile App MRD Template (iOS & Android)",
+    "category": "Mobile App",
+    "doc_type": "mobile-app",
+    "sections_count": 8,
+    "target_keyword": "mobile app MRD template",
+    "url": "https://mrd.cc/templates/mobile-app-mrd-template/",
+    "markdown_file": "templates/mobile-app-mrd-template.md"
+  },
+  {
+    "slug": "enterprise-mrd-template",
+    "title": "Enterprise Software MRD Template",
+    "category": "Enterprise",
+    "doc_type": "enterprise",
+    "sections_count": 8,
+    "target_keyword": "enterprise MRD template",
+    "url": "https://mrd.cc/templates/enterprise-mrd-template/",
+    "markdown_file": "templates/enterprise-mrd-template.md"
+  },
+  {
+    "slug": "mrd-template-word",
+    "title": "MRD Template for Microsoft Word (.docx) — Free Download",
+    "category": "By Format",
+    "doc_type": "saas",
+    "sections_count": 8,
+    "target_keyword": "MRD template word",
+    "url": "https://mrd.cc/templates/mrd-template-word/",
+    "markdown_file": "templates/mrd-template-word.md"
+  },
+  {
+    "slug": "mrd-template-pdf",
+    "title": "MRD Template PDF — Print-Ready Executive Download",
+    "category": "By Format",
+    "doc_type": "enterprise",
+    "sections_count": 8,
+    "target_keyword": "MRD template PDF",
+    "url": "https://mrd.cc/templates/mrd-template-pdf/",
+    "markdown_file": "templates/mrd-template-pdf.md"
+  },
+  {
+    "slug": "mrd-template-notion",
+    "title": "MRD Template for Notion, Confluence & Markdown",
+    "category": "By Format",
+    "doc_type": "ai-product",
+    "sections_count": 8,
+    "target_keyword": "MRD template notion",
+    "url": "https://mrd.cc/templates/mrd-template-notion/",
+    "markdown_file": "templates/mrd-template-notion.md"
+  },
+  {
+    "slug": "mrd-template-powerpoint",
+    "title": "Executive MRD Presentation & Slide Deck Outline Template",
+    "category": "By Format",
+    "doc_type": "saas",
+    "sections_count": 8,
+    "target_keyword": "MRD template powerpoint",
+    "url": "https://mrd.cc/templates/mrd-template-powerpoint/",
+    "markdown_file": "templates/mrd-template-powerpoint.md"
+  },
+  {
+    "slug": "hardware-mrd-template",
+    "title": "Hardware & IoT Product MRD Template",
+    "category": "Hardware & IoT",
+    "doc_type": "hardware",
+    "sections_count": 8,
+    "target_keyword": "hardware MRD template",
+    "url": "https://mrd.cc/templates/hardware-mrd-template/",
+    "markdown_file": "templates/hardware-mrd-template.md"
+  },
+  {
+    "slug": "mrd-template-excel",
+    "title": "MRD Template Excel (.xlsx) — Multi-Sheet Workbook Download",
+    "category": "By Format",
+    "doc_type": "saas",
+    "sections_count": 8,
+    "target_keyword": "MRD template excel",
+    "url": "https://mrd.cc/templates/mrd-template-excel/",
+    "markdown_file": "templates/mrd-template-excel.md"
+  },
+  {
+    "slug": "prd-template",
+    "title": "Free Product Requirements Document (PRD) Template — Word, Excel, PDF & Notion",
+    "category": "PRD · BRD · Business Case",
+    "doc_type": "saas",
+    "sections_count": 8,
+    "target_keyword": "PRD template",
+    "url": "https://mrd.cc/templates/prd-template/",
+    "markdown_file": "templates/prd-template.md"
+  },
+  {
+    "slug": "brd-template",
+    "title": "Free Business Requirements Document (BRD) Template — Word, Excel & PDF",
+    "category": "PRD · BRD · Business Case",
+    "doc_type": "enterprise",
+    "sections_count": 8,
+    "target_keyword": "BRD template",
+    "url": "https://mrd.cc/templates/brd-template/",
+    "markdown_file": "templates/brd-template.md"
+  },
+  {
+    "slug": "business-case-template",
+    "title": "Free Product Business Case Template — Word, Excel & PDF",
+    "category": "PRD · BRD · Business Case",
+    "doc_type": "saas",
+    "sections_count": 8,
+    "target_keyword": "business case template",
+    "url": "https://mrd.cc/templates/business-case-template/",
+    "markdown_file": "templates/business-case-template.md"
+  },
+  {
+    "slug": "software-product-mrd-template",
+    "title": "MRD Template for Software Products — Word, Excel, PPTX & PDF",
+    "category": "General",
+    "doc_type": "saas",
+    "sections_count": 10,
+    "target_keyword": "mrd template for software product",
+    "url": "https://mrd.cc/templates/software-product-mrd-template/",
+    "markdown_file": "templates/software-product-mrd-template.md"
+  },
+  {
+    "slug": "ai-saas-prd-template",
+    "title": "AI SaaS PRD Template (Evaluation Rubrics, Guardrails & Cursor Spec)",
+    "category": "PRD · BRD · Business Case",
+    "doc_type": "ai-product",
+    "sections_count": 9,
+    "target_keyword": "ai saas prd template",
+    "url": "https://mrd.cc/templates/ai-saas-prd-template/",
+    "markdown_file": "templates/ai-saas-prd-template.md"
+  }
+]

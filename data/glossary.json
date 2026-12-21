@@ -1,0 +1,100 @@
+[
+  {
+    "term": "Market Requirements Document",
+    "acronym": "MRD",
+    "category": "Core Documents",
+    "definition": "A strategic product management document that defines the target market opportunity, buyer and user personas, validated customer pain points, competitive differentiation, and high-level market requirements prior to engineering specification.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Product Requirements Document",
+    "acronym": "PRD",
+    "category": "Core Documents",
+    "definition": "A functional execution blueprint authored after MRD sign-off that details user stories, UX workflows, API constraints, edge cases, and QA acceptance criteria for engineering and design teams.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Business Requirements Document",
+    "acronym": "BRD",
+    "category": "Core Documents",
+    "definition": "An executive document outlining internal corporate objectives, financial return expectations, compliance mandates, and organizational constraints justifying an investment or transformation initiative.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Functional Requirements Document",
+    "acronym": "FRD",
+    "category": "Core Documents",
+    "definition": "A deterministic technical specification detailing system inputs, processing rules, data validations, error states, and audit traceability required by enterprise engineering and QA teams.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Product Brief",
+    "acronym": "",
+    "category": "Core Documents",
+    "definition": "A lightweight 1–2 page alignment memo summarizing problem context, hypothesis, and proposed scope for incremental features inside an established product.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "TAM, SAM & SOM",
+    "acronym": "TAM / SAM / SOM",
+    "category": "Market Sizing",
+    "definition": "Three concentric market sizing tiers: Total Addressable Market (overall category demand), Serviceable Available Market (segment reachable by your product & geography), and Serviceable Obtainable Market (realistic 1–3 year capture).",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Bottom-Up Market Sizing",
+    "acronym": "",
+    "category": "Market Sizing",
+    "definition": "Estimating market revenue potential by multiplying verifiable target customer counts by realistic annual contract value (ACV) or unit pricing, rather than taking an arbitrary percentage of a top-down analyst headline.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Ideal Customer Profile",
+    "acronym": "ICP",
+    "category": "Customers & Strategy",
+    "definition": "A firmographic and operational definition of the companies that derive the fastest ROI, highest retention, and lowest acquisition friction from your product (industry, headcount, tech stack, compliance trigger).",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "B2B Buying Committee",
+    "acronym": "",
+    "category": "Customers & Strategy",
+    "definition": "The group of internal stakeholders involved in approving a B2B purchase—typically comprising the Economic Buyer (budget), Champion / Primary User (daily workflow), and Technical / Security Evaluator (IT/InfoSec veto).",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Jobs to Be Done",
+    "acronym": "JTBD",
+    "category": "Customers & Strategy",
+    "definition": "A product discovery framework explaining what functional, operational, or commercial progress a customer is trying to achieve—independent of any specific UI feature.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Competitive Differentiation Wedge",
+    "acronym": "",
+    "category": "Customers & Strategy",
+    "definition": "The single sharp, verifiable advantage (speed to deploy, accuracy, compliance, offline reliability, or cost compression) compelling enough to overcome customer switching inertia and status-quo spreadsheets.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "P0 / P1 / P2 Requirement Prioritization",
+    "acronym": "P0 / P1 / P2",
+    "category": "Prioritization & KPIs",
+    "definition": "A tiered prioritization discipline where P0 denotes launch-blocking market necessities, P1 denotes high-value competitive parity or expansion capabilities, and P2 denotes future roadmap bets.",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "ACV & Net Revenue Retention",
+    "acronym": "ACV / NRR",
+    "category": "Prioritization & KPIs",
+    "definition": "Annual Contract Value (average annualized recurring revenue per customer account) and Net Revenue Retention (percentage of recurring revenue retained plus expansion minus churn over 12 months).",
+    "url": "https://mrd.cc/glossary/"
+  },
+  {
+    "term": "Leading vs. Lagging KPIs",
+    "acronym": "",
+    "category": "Prioritization & KPIs",
+    "definition": "Leading KPIs measure early behavioral traction (Time-to-First-Value, Week-4 Retention, Cycle Time Reduction), while lagging KPIs measure delayed financial outcomes (Annual ARR, Gross Margin, Renewal Rate).",
+    "url": "https://mrd.cc/glossary/"
+  }
+]

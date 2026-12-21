@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "aha",
+    "name": "Aha! Roadmaps",
+    "category": "PM Platforms",
+    "starting_price": "From $59 / user / mo",
+    "best_for": "Mid-market & Enterprise PMOs linking OKRs to roadmaps",
+    "mrd_prd_support": "Built-in strategy, initiatives & requirements templates",
+    "comparison_url": "https://mrd.cc/software/"
+  },
+  {
+    "slug": "productboard",
+    "name": "Productboard",
+    "category": "PM Platforms",
+    "starting_price": "From $19 / maker / mo",
+    "best_for": "Customer-centric SaaS teams synthesizing sales & support feedback",
+    "mrd_prd_support": "Feedback insights tied to prioritized feature boards",
+    "comparison_url": "https://mrd.cc/software/"
+  },
+  {
+    "slug": "prodpad",
+    "name": "ProdPad",
+    "category": "PM Platforms",
+    "starting_price": "From $24 / editor / mo",
+    "best_for": "Outcome-driven product teams running Now / Next / Later lean roadmaps",
+    "mrd_prd_support": "Lean Now/Next/Later roadmaps, idea backlogs & customer feedback portals",
+    "comparison_url": "https://mrd.cc/software/"
+  },
+  {
+    "slug": "jira-product-discovery",
+    "name": "Jira Product Discovery",
+    "category": "PM Platforms",
+    "starting_price": "Free up to 3 creators · $10 / creator / mo",
+    "best_for": "Atlassian teams connecting discovery ideas directly to Jira epics",
+    "mrd_prd_support": "Idea views, custom impact/effort matrices & linked epics",
+    "comparison_url": "https://mrd.cc/software/"
+  },
+  {
+    "slug": "linear",
+    "name": "Linear",
+    "category": "Docs & Roadmaps",
+    "starting_price": "Free tier · $8 / user / mo",
+    "best_for": "High-velocity startup & AI product/engineering squads",
+    "mrd_prd_support": "Project briefs, milestones & ultra-fast issue execution",
+    "comparison_url": "https://mrd.cc/software/"
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "category": "Docs & Roadmaps",
+    "starting_price": "Free tier · $10 / member / mo",
+    "best_for": "All-in-one startup product wikis, MRDs, PRDs & launch checklists",
+    "mrd_prd_support": "Connected MRD/PRD databases, templates & team wikis",
+    "comparison_url": "https://mrd.cc/software/"
+  },
+  {
+    "slug": "dovetail",
+    "name": "Dovetail",
+    "category": "AI PM Tools",
+    "starting_price": "Free tier · $29 / user / mo",
+    "best_for": "AI-assisted buyer interview transcription & insight clustering",
+    "mrd_prd_support": "Evidence repository feeding MRD Sections 3 & 4",
+    "comparison_url": "https://mrd.cc/software/"
+  },
+  {
+    "slug": "chatprd",
+    "name": "ChatPRD",
+    "category": "AI PM Tools",
+    "starting_price": "Free tier · ~$15 / mo Pro",
+    "best_for": "AI-assisted PRD drafting & rapid engineering spec coaching",
+    "mrd_prd_support": "AI co-pilot for expanding PRDs & user stories",
+    "comparison_url": "https://mrd.cc/software/"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity Pro",
+    "category": "AI PM Tools",
+    "starting_price": "Free tier · $20 / mo Pro",
+    "best_for": "Cited competitive teardowns & rapid market sizing research",
+    "mrd_prd_support": "Source-cited market benchmarks for MRD Sections 2 & 5",
+    "comparison_url": "https://mrd.cc/software/"
+  }
+]

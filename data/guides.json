@@ -1,0 +1,135 @@
+[
+  {
+    "slug": "what-is-mrd",
+    "title": "What Is an MRD (Market Requirements Document)? Complete Guide",
+    "category": "Fundamentals",
+    "read_time": "7 min read",
+    "url": "https://mrd.cc/guides/what-is-mrd/"
+  },
+  {
+    "slug": "how-to-write-mrd",
+    "title": "How to Write an MRD: Step-by-Step Guide for Product Managers",
+    "category": "Writing & Structure",
+    "read_time": "9 min read",
+    "url": "https://mrd.cc/guides/how-to-write-mrd/"
+  },
+  {
+    "slug": "mrd-vs-prd",
+    "title": "MRD vs PRD: Key Differences, Ownership & When to Use Each",
+    "category": "Comparisons",
+    "read_time": "6 min read",
+    "url": "https://mrd.cc/guides/mrd-vs-prd/"
+  },
+  {
+    "slug": "mrd-vs-brd",
+    "title": "MRD vs BRD: Market Requirements vs Business Requirements",
+    "category": "Comparisons",
+    "read_time": "6 min read",
+    "url": "https://mrd.cc/guides/mrd-vs-brd/"
+  },
+  {
+    "slug": "mrd-prd-brd",
+    "title": "MRD vs PRD vs BRD: Complete Product Documentation Hierarchy",
+    "category": "Comparisons",
+    "read_time": "7 min read",
+    "url": "https://mrd.cc/guides/mrd-prd-brd/"
+  },
+  {
+    "slug": "mrd-structure",
+    "title": "MRD Structure: Standard Outline & Section-by-Section Blueprint",
+    "category": "Writing & Structure",
+    "read_time": "6 min read",
+    "url": "https://mrd.cc/guides/mrd-structure/"
+  },
+  {
+    "slug": "mrd-checklist",
+    "title": "MRD Checklist: 18 Quality Checks Before Executive Sign-Off",
+    "category": "Writing & Structure",
+    "read_time": "5 min read",
+    "url": "https://mrd.cc/guides/mrd-checklist/"
+  },
+  {
+    "slug": "mrd-best-practices",
+    "title": "MRD Best Practices Used by Senior Product Managers",
+    "category": "Writing & Structure",
+    "read_time": "6 min read",
+    "url": "https://mrd.cc/guides/mrd-best-practices/"
+  },
+  {
+    "slug": "mrd-vs-frd",
+    "title": "MRD vs FRD: Market Requirements vs Functional Requirements Document",
+    "category": "Comparisons",
+    "read_time": "6 min read",
+    "url": "https://mrd.cc/guides/mrd-vs-frd/"
+  },
+  {
+    "slug": "mrd-vs-product-brief",
+    "title": "MRD vs Product Brief: Choosing the Right Discovery Document",
+    "category": "Comparisons",
+    "read_time": "5 min read",
+    "url": "https://mrd.cc/guides/mrd-vs-product-brief/"
+  },
+  {
+    "slug": "mrd-vs-business-case",
+    "title": "MRD vs Business Case: Product Market Fit vs Financial ROI",
+    "category": "Comparisons",
+    "read_time": "6 min read",
+    "url": "https://mrd.cc/guides/mrd-vs-business-case/"
+  },
+  {
+    "slug": "market-research-guide",
+    "title": "Product Market Research Guide: Qualitative Discovery & Bottom-Up Sizing",
+    "category": "Strategy & Research",
+    "read_time": "8 min read",
+    "url": "https://mrd.cc/guides/market-research-guide/"
+  },
+  {
+    "slug": "requirements-analysis-guide",
+    "title": "Requirements Analysis & Prioritization: RICE Scoring & Eliminating P0 Bloat",
+    "category": "Strategy & Research",
+    "read_time": "7 min read",
+    "url": "https://mrd.cc/guides/requirements-analysis-guide/"
+  },
+  {
+    "slug": "competitive-analysis-framework",
+    "title": "Competitive Analysis Framework for Product Managers & MRDs",
+    "category": "Strategy & Research",
+    "read_time": "7 min read",
+    "url": "https://mrd.cc/guides/competitive-analysis-framework/"
+  },
+  {
+    "slug": "product-planning-roadmap",
+    "title": "Product Planning & Roadmapping: Turning MRDs Into Executable Quarterly Plans",
+    "category": "Strategy & Research",
+    "read_time": "8 min read",
+    "url": "https://mrd.cc/guides/product-planning-roadmap/"
+  },
+  {
+    "slug": "product-requirements-for-startups",
+    "title": "Product Requirements for Startups: Lean MRD-to-PRD Playbook (2026)",
+    "category": "Strategy & Research",
+    "read_time": "8 min read",
+    "url": "https://mrd.cc/guides/product-requirements-for-startups/"
+  },
+  {
+    "slug": "competitor-analysis-for-saas",
+    "title": "Competitor Analysis for SaaS: Pricing, Feature Matrix & Positioning Wedge",
+    "category": "Strategy & Research",
+    "read_time": "9 min read",
+    "url": "https://mrd.cc/guides/competitor-analysis-for-saas/"
+  },
+  {
+    "slug": "how-to-write-prd",
+    "title": "How to Write a PRD (Product Requirements Document): 9-Section Guide",
+    "category": "Writing & Structure",
+    "read_time": "10 min read",
+    "url": "https://mrd.cc/guides/how-to-write-prd/"
+  },
+  {
+    "slug": "acceptance-criteria-guide",
+    "title": "Acceptance Criteria Guide: Writing Given / When / Then Specs Engineers Love",
+    "category": "Writing & Structure",
+    "read_time": "7 min read",
+    "url": "https://mrd.cc/guides/acceptance-criteria-guide/"
+  }
+]

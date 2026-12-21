@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "saas-mrd",
+    "title": "SaaS MRD Example: FlowLedger Multi-Entity Revenue Automation",
+    "industry": "SaaS",
+    "company_name": "FlowLedger Cloud",
+    "url": "https://mrd.cc/examples/saas-mrd/"
+  },
+  {
+    "slug": "ai-product-mrd",
+    "title": "AI Product MRD Example: ClausePilot Commercial Contract Copilot",
+    "industry": "AI Product",
+    "company_name": "ClausePilot Legal",
+    "url": "https://mrd.cc/examples/ai-product-mrd/"
+  },
+  {
+    "slug": "fintech-mrd",
+    "title": "FinTech MRD Example: ClearRail Cross-Border B2B Treasury Settlement",
+    "industry": "FinTech",
+    "company_name": "ClearRail Treasury",
+    "url": "https://mrd.cc/examples/fintech-mrd/"
+  },
+  {
+    "slug": "mobile-app-mrd",
+    "title": "Mobile App MRD Example: StrideSync Offline Field Asset Inspection",
+    "industry": "Mobile App",
+    "company_name": "StrideSync Field",
+    "url": "https://mrd.cc/examples/mobile-app-mrd/"
+  },
+  {
+    "slug": "ecommerce-mrd",
+    "title": "E-commerce MRD Example: CartCraft B2B Wholesale Reordering Portal",
+    "industry": "E-commerce",
+    "company_name": "CartCraft Commerce",
+    "url": "https://mrd.cc/examples/ecommerce-mrd/"
+  },
+  {
+    "slug": "hardware-mrd",
+    "title": "Hardware & IoT MRD Example: VoltSense Pro Smart Sub-Metering Gateway",
+    "industry": "Hardware & IoT",
+    "company_name": "VoltSense Pro Gateway",
+    "url": "https://mrd.cc/examples/hardware-mrd/"
+  },
+  {
+    "slug": "mobile-app-prd",
+    "title": "Mobile App PRD Example: StrideSync Offline Field Inspection v1.4",
+    "industry": "Mobile App",
+    "company_name": "StrideSync Mobile (PRD)",
+    "url": "https://mrd.cc/examples/mobile-app-prd/"
+  }
+]
