@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Product Management Guides | MRD.cc Open Index</title>
+  <meta name="description" content="Browse 19 Product Management Guides maintained by MRD.cc with direct links to free interactive generators and exports.">
+  <link rel="canonical" href="https://g7j-com.github.io/mrd-templates/guides.html">
+  <meta property="og:title" content="Product Management Guides | MRD.cc Open Index">
+  <meta property="og:description" content="Browse 19 Product Management Guides maintained by MRD.cc with direct links to free interactive generators and exports.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://g7j-com.github.io/mrd-templates/guides.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap"><h1>Product Management Guides</h1><p>Synced from <a href="https://mrd.cc/guides/">https://mrd.cc/guides/</a>.</p><nav><a href="index.html">Overview</a><a href="templates.html">Templates</a><a href="tools.html">PM Tools</a><a href="checklists.html">Checklists</a><a href="guides.html" class="active">Guides</a><a href="software.html">Software</a></nav></div></header>
+  <main class="wrap"><p class="meta">19 entries · <a href="https://mrd.cc/guides/">Open interactive section on MRD.cc →</a></p><input class="search" type="search" data-filter-table="tbl-guides" placeholder="Filter guides..."><div class="tbl-wrap"><table id="tbl-guides"><thead><tr><th>Guide</th><th>Category</th><th>Read Time</th></tr></thead><tbody><tr><td><a href="https://mrd.cc/guides/what-is-mrd/">What Is an MRD (Market Requirements Document)? Complete Guide</a></td><td>Fundamentals</td><td>7 min read</td></tr><tr><td><a href="https://mrd.cc/guides/how-to-write-mrd/">How to Write an MRD: Step-by-Step Guide for Product Managers</a></td><td>Writing &amp; Structure</td><td>9 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-vs-prd/">MRD vs PRD: Key Differences, Ownership &amp; When to Use Each</a></td><td>Comparisons</td><td>6 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-vs-brd/">MRD vs BRD: Market Requirements vs Business Requirements</a></td><td>Comparisons</td><td>6 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-prd-brd/">MRD vs PRD vs BRD: Complete Product Documentation Hierarchy</a></td><td>Comparisons</td><td>7 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-structure/">MRD Structure: Standard Outline &amp; Section-by-Section Blueprint</a></td><td>Writing &amp; Structure</td><td>6 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-checklist/">MRD Checklist: 18 Quality Checks Before Executive Sign-Off</a></td><td>Writing &amp; Structure</td><td>5 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-best-practices/">MRD Best Practices Used by Senior Product Managers</a></td><td>Writing &amp; Structure</td><td>6 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-vs-frd/">MRD vs FRD: Market Requirements vs Functional Requirements Document</a></td><td>Comparisons</td><td>6 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-vs-product-brief/">MRD vs Product Brief: Choosing the Right Discovery Document</a></td><td>Comparisons</td><td>5 min read</td></tr><tr><td><a href="https://mrd.cc/guides/mrd-vs-business-case/">MRD vs Business Case: Product Market Fit vs Financial ROI</a></td><td>Comparisons</td><td>6 min read</td></tr><tr><td><a href="https://mrd.cc/guides/market-research-guide/">Product Market Research Guide: Qualitative Discovery &amp; Bottom-Up Sizing</a></td><td>Strategy &amp; Research</td><td>8 min read</td></tr><tr><td><a href="https://mrd.cc/guides/requirements-analysis-guide/">Requirements Analysis &amp; Prioritization: RICE Scoring &amp; Eliminating P0 Bloat</a></td><td>Strategy &amp; Research</td><td>7 min read</td></tr><tr><td><a href="https://mrd.cc/guides/competitive-analysis-framework/">Competitive Analysis Framework for Product Managers &amp; MRDs</a></td><td>Strategy &amp; Research</td><td>7 min read</td></tr><tr><td><a href="https://mrd.cc/guides/product-planning-roadmap/">Product Planning &amp; Roadmapping: Turning MRDs Into Executable Quarterly Plans</a></td><td>Strategy &amp; Research</td><td>8 min read</td></tr><tr><td><a href="https://mrd.cc/guides/product-requirements-for-startups/">Product Requirements for Startups: Lean MRD-to-PRD Playbook (2026)</a></td><td>Strategy &amp; Research</td><td>8 min read</td></tr><tr><td><a href="https://mrd.cc/guides/competitor-analysis-for-saas/">Competitor Analysis for SaaS: Pricing, Feature Matrix &amp; Positioning Wedge</a></td><td>Strategy &amp; Research</td><td>9 min read</td></tr><tr><td><a href="https://mrd.cc/guides/how-to-write-prd/">How to Write a PRD (Product Requirements Document): 9-Section Guide</a></td><td>Writing &amp; Structure</td><td>10 min read</td></tr><tr><td><a href="https://mrd.cc/guides/acceptance-criteria-guide/">Acceptance Criteria Guide: Writing Given / When / Then Specs Engineers Love</a></td><td>Writing &amp; Structure</td><td>7 min read</td></tr></tbody></table></div></main>
+  <footer><div class="wrap">Maintained by <a href="https://mrd.cc/">MRD.cc</a> · MIT Licensed Markdown templates & open index · <a href="sitemap.xml">sitemap.xml</a></div></footer>
+  <script>
+document.querySelectorAll('[data-filter-table]').forEach(function(input){
+  var tbl = document.getElementById(input.getAttribute('data-filter-table'));
+  if(!tbl) return;
+  input.addEventListener('input', function(){
+    var q = input.value.trim().toLowerCase();
+    tbl.querySelectorAll('tbody tr').forEach(function(tr){
+      tr.style.display = !q || tr.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+});
+</script>
+
+</body>
+</html>

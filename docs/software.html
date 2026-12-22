@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PM Software Platform Comparisons | MRD.cc Open Index</title>
+  <meta name="description" content="Browse 9 PM Software Platform Comparisons maintained by MRD.cc with direct links to free interactive generators and exports.">
+  <link rel="canonical" href="https://g7j-com.github.io/mrd-templates/software.html">
+  <meta property="og:title" content="PM Software Platform Comparisons | MRD.cc Open Index">
+  <meta property="og:description" content="Browse 9 PM Software Platform Comparisons maintained by MRD.cc with direct links to free interactive generators and exports.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://g7j-com.github.io/mrd-templates/software.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap"><h1>PM Software Platform Comparisons</h1><p>Synced from <a href="https://mrd.cc/software/">https://mrd.cc/software/</a>.</p><nav><a href="index.html">Overview</a><a href="templates.html">Templates</a><a href="tools.html">PM Tools</a><a href="checklists.html">Checklists</a><a href="guides.html">Guides</a><a href="software.html" class="active">Software</a></nav></div></header>
+  <main class="wrap"><p class="meta">9 entries · <a href="https://mrd.cc/software/">Open interactive section on MRD.cc →</a></p><input class="search" type="search" data-filter-table="tbl-software" placeholder="Filter software..."><div class="tbl-wrap"><table id="tbl-software"><thead><tr><th>Platform</th><th>Category</th><th>Starting Price</th><th>Best For</th></tr></thead><tbody><tr><td><a href="https://mrd.cc/software/">Aha! Roadmaps</a></td><td>PM Platforms</td><td>From $59 / user / mo</td><td>Mid-market &amp; Enterprise PMOs linking OKRs to roadmaps</td></tr><tr><td><a href="https://mrd.cc/software/">Productboard</a></td><td>PM Platforms</td><td>From $19 / maker / mo</td><td>Customer-centric SaaS teams synthesizing sales &amp; support feedback</td></tr><tr><td><a href="https://mrd.cc/software/">ProdPad</a></td><td>PM Platforms</td><td>From $24 / editor / mo</td><td>Outcome-driven product teams running Now / Next / Later lean roadmaps</td></tr><tr><td><a href="https://mrd.cc/software/">Jira Product Discovery</a></td><td>PM Platforms</td><td>Free up to 3 creators · $10 / creator / mo</td><td>Atlassian teams connecting discovery ideas directly to Jira epics</td></tr><tr><td><a href="https://mrd.cc/software/">Linear</a></td><td>Docs &amp; Roadmaps</td><td>Free tier · $8 / user / mo</td><td>High-velocity startup &amp; AI product/engineering squads</td></tr><tr><td><a href="https://mrd.cc/software/">Notion</a></td><td>Docs &amp; Roadmaps</td><td>Free tier · $10 / member / mo</td><td>All-in-one startup product wikis, MRDs, PRDs &amp; launch checklists</td></tr><tr><td><a href="https://mrd.cc/software/">Dovetail</a></td><td>AI PM Tools</td><td>Free tier · $29 / user / mo</td><td>AI-assisted buyer interview transcription &amp; insight clustering</td></tr><tr><td><a href="https://mrd.cc/software/">ChatPRD</a></td><td>AI PM Tools</td><td>Free tier · ~$15 / mo Pro</td><td>AI-assisted PRD drafting &amp; rapid engineering spec coaching</td></tr><tr><td><a href="https://mrd.cc/software/">Perplexity Pro</a></td><td>AI PM Tools</td><td>Free tier · $20 / mo Pro</td><td>Cited competitive teardowns &amp; rapid market sizing research</td></tr></tbody></table></div></main>
+  <footer><div class="wrap">Maintained by <a href="https://mrd.cc/">MRD.cc</a> · MIT Licensed Markdown templates & open index · <a href="sitemap.xml">sitemap.xml</a></div></footer>
+  <script>
+document.querySelectorAll('[data-filter-table]').forEach(function(input){
+  var tbl = document.getElementById(input.getAttribute('data-filter-table'));
+  if(!tbl) return;
+  input.addEventListener('input', function(){
+    var q = input.value.trim().toLowerCase();
+    tbl.querySelectorAll('tbody tr').forEach(function(tr){
+      tr.style.display = !q || tr.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+});
+</script>
+
+</body>
+</html>

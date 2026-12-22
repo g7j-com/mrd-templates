@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Execution &amp; Handoff Checklists | MRD.cc Open Index</title>
+  <meta name="description" content="Browse 4 Execution &amp; Handoff Checklists maintained by MRD.cc with direct links to free interactive generators and exports.">
+  <link rel="canonical" href="https://g7j-com.github.io/mrd-templates/checklists.html">
+  <meta property="og:title" content="Execution &amp; Handoff Checklists | MRD.cc Open Index">
+  <meta property="og:description" content="Browse 4 Execution &amp; Handoff Checklists maintained by MRD.cc with direct links to free interactive generators and exports.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://g7j-com.github.io/mrd-templates/checklists.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap"><h1>Execution &amp; Handoff Checklists</h1><p>Synced from <a href="https://mrd.cc/tools/">https://mrd.cc/tools/</a>.</p><nav><a href="index.html">Overview</a><a href="templates.html">Templates</a><a href="tools.html">PM Tools</a><a href="checklists.html" class="active">Checklists</a><a href="guides.html">Guides</a><a href="software.html">Software</a></nav></div></header>
+  <main class="wrap"><p class="meta">4 entries · <a href="https://mrd.cc/tools/">Open interactive section on MRD.cc →</a></p><input class="search" type="search" data-filter-table="tbl-checklists" placeholder="Filter checklists..."><div class="tbl-wrap"><table id="tbl-checklists"><thead><tr><th>Checklist</th><th>Markdown</th></tr></thead><tbody><tr><td><a href="https://mrd.cc/tools/mrd-checklist/">MRD Executive Readiness Checklist</a></td><td><a href="https://github.com/g7j-com/mrd-templates/blob/main/checklists/mrd-checklist.md">.md</a></td></tr><tr><td><a href="https://mrd.cc/tools/prd-handoff-checklist/">PRD Engineering Handoff Checklist</a></td><td><a href="https://github.com/g7j-com/mrd-templates/blob/main/checklists/prd-handoff-checklist.md">.md</a></td></tr><tr><td><a href="https://mrd.cc/tools/product-launch-checklist/">Product Launch &amp; GTM Readiness Checklist</a></td><td><a href="https://github.com/g7j-com/mrd-templates/blob/main/checklists/product-launch-checklist.md">.md</a></td></tr><tr><td><a href="https://mrd.cc/tools/competitive-analysis-checklist/">Competitive Analysis &amp; Market Discovery Checklist</a></td><td><a href="https://github.com/g7j-com/mrd-templates/blob/main/checklists/competitive-analysis-checklist.md">.md</a></td></tr></tbody></table></div></main>
+  <footer><div class="wrap">Maintained by <a href="https://mrd.cc/">MRD.cc</a> · MIT Licensed Markdown templates & open index · <a href="sitemap.xml">sitemap.xml</a></div></footer>
+  <script>
+document.querySelectorAll('[data-filter-table]').forEach(function(input){
+  var tbl = document.getElementById(input.getAttribute('data-filter-table'));
+  if(!tbl) return;
+  input.addEventListener('input', function(){
+    var q = input.value.trim().toLowerCase();
+    tbl.querySelectorAll('tbody tr').forEach(function(tr){
+      tr.style.display = !q || tr.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+});
+</script>
+
+</body>
+</html>
